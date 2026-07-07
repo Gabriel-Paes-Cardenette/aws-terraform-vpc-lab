@@ -4,15 +4,15 @@
 ![AWS](https://img.shields.io/badge/AWS-VPC-FF9900?logo=amazonaws&logoColor=white)
 ![Infrastructure as Code](https://img.shields.io/badge/Infrastructure_as_Code-IaC-blue)
 
-Projeto de Infraestrutura como Código (IaC) utilizando Terraform para provisionar uma infraestrutura completa na AWS.
+Provisioning a complete AWS networking infrastructure using Terraform and Infrastructure as Code.
 
 ---
 
-# 🎯 Objetivo
+## 🎯 Objective
 
-Este projeto demonstra como criar uma infraestrutura de rede na AWS utilizando Terraform.
+This project demonstrates how to provision a complete AWS network infrastructure using Terraform.
 
-A infraestrutura provisionada inclui:
+The infrastructure includes:
 
 - Amazon VPC
 - Public Subnet
@@ -22,11 +22,9 @@ A infraestrutura provisionada inclui:
 - Security Group
 - Amazon EC2
 
-Todo o ambiente foi criado automaticamente utilizando Infrastructure as Code (IaC).
-
 ---
 
-# 🏗 Arquitetura
+## 🏗 Architecture
 
 ```text
                 Internet
@@ -42,18 +40,18 @@ Todo o ambiente foi criado automaticamente utilizando Infrastructure as Code (Ia
                     │
                     ▼
           Security Group
-             │
-             ▼
-          EC2 Instance
+                    │
+                    ▼
+              EC2 Instance
 ```
 
 ---
 
-# ☁ Serviços AWS utilizados
+## ☁️ AWS Services Used
 
 - Amazon VPC
 - Amazon EC2
-- Amazon Subnet
+- Public Subnet
 - Internet Gateway
 - Route Table
 - Security Groups
@@ -62,9 +60,7 @@ Todo o ambiente foi criado automaticamente utilizando Infrastructure as Code (Ia
 
 ---
 
-# ⚙ Recursos Terraform
-
-Este projeto cria automaticamente:
+## ⚙️ Terraform Resources
 
 - VPC
 - Public Subnet
@@ -76,103 +72,100 @@ Este projeto cria automaticamente:
 
 ---
 
-# 🚀 Fluxo Terraform
+## 🚀 Terraform Workflow
 
 ```bash
 terraform init
-
 terraform plan
-
 terraform apply
-
 terraform destroy
 ```
 
 ---
 
-# 📸 Capturas de tela
+## 📸 Screenshots
 
-## Terraform Init
+### Terraform Init
 
 <p align="center">
-<img src="screenshots/terraform-init.png" width="900">
+  <img src="screenshots/terraform-init.png" width="900">
 </p>
 
 ---
 
-## Terraform Plan
+### Terraform Plan
 
 <p align="center">
-<img src="screenshots/terraform-plan.png" width="900">
+  <img src="screenshots/terraform-plan.png" width="900">
 </p>
 
 ---
 
-## Terraform Apply
+### Terraform Apply
 
 <p align="center">
-<img src="screenshots/terraform-apply-success.png" width="900">
+  <img src="screenshots/terraform-apply-success.png" width="900">
 </p>
 
 ---
 
-## Amazon VPC
+### Amazon VPC
 
 <p align="center">
-<img src="screenshots/aws-vpc-created.png" width="900">
+  <img src="screenshots/aws-vpc-created.png" width="900">
 </p>
 
 ---
 
-## Public Subnet
+### Public Subnet
 
 <p align="center">
-<img src="screenshots/aws-public-subnet.png" width="900">
+  <img src="screenshots/aws-public-subnet.png" width="900">
 </p>
 
 ---
 
-## Internet Gateway
+### Internet Gateway
 
 <p align="center">
-<img src="screenshots/aws-internet-gateway.png" width="900">
+  <img src="screenshots/aws-internet-gateway.png" width="900">
 </p>
 
 ---
 
-## Route Table
+### Route Table
 
 <p align="center">
-<img src="screenshots/aws-route-table.png" width="900">
+  <img src="screenshots/aws-route-table.png" width="900">
 </p>
 
 ---
 
-## Security Group
+### Security Group
 
 <p align="center">
-<img src="screenshots/aws-security-group.png" width="900">
+  <img src="screenshots/aws-security-group.png" width="900">
 </p>
 
 ---
 
-## EC2 Running
+### EC2 Running
 
 <p align="center">
-<img src="screenshots/aws-ec2-running.png" width="900">
+  <img src="screenshots/aws-ec2-running.png" width="900">
 </p>
 
 ---
 
-## Terraform Destroy
+### Terraform Destroy
 
 <p align="center">
-<img src="screenshots/terraform-destroy-success.png" width="900">
+  <img src="screenshots/terraform-destroy-success.png" width="900">
 </p>
 
 ---
 
-# 📚 Conceitos praticados
+## 📚 Concepts Practiced
 
 - Infrastructure as Code (IaC)
 - Terraform Providers
@@ -184,17 +177,17 @@ terraform destroy
 - Route Tables
 - Security Groups
 - Amazon EC2
-- Provisionamento automatizado
-- Gerenciamento de infraestrutura
+- Automated Provisioning
+- Infrastructure Lifecycle Management
 
 ---
 
-# 🎯 Habilidades desenvolvidas
+## 🎯 Skills Demonstrated
 
 - Terraform
 - AWS Networking
 - Amazon VPC
-- EC2
+- Amazon EC2
 - Git
 - GitHub
 - Infrastructure as Code
@@ -202,7 +195,7 @@ terraform destroy
 
 ---
 
-# 📂 Estrutura do projeto
+## 📂 Project Structure
 
 ```text
 aws-terraform-vpc-lab/
@@ -219,21 +212,21 @@ aws-terraform-vpc-lab/
 
 ---
 
-# 📖 Aprendizados
+## 📖 Learnings
 
-Durante este laboratório foram praticados conceitos fundamentais de redes na AWS utilizando Terraform.
+During this lab, I practiced fundamental AWS networking concepts using Terraform.
 
-Além da criação da infraestrutura, foi realizado todo o ciclo de vida do ambiente:
+The full infrastructure lifecycle was executed:
 
-- Provisionamento
-- Validação no Console AWS
-- Destruição completa da infraestrutura utilizando Terraform
+- Provisioning
+- Validation in the AWS Console
+- Complete destruction using Terraform
 
-Essa abordagem segue boas práticas de Infrastructure as Code e evita custos desnecessários em ambientes de laboratório.
+This approach follows Infrastructure as Code best practices and helps avoid unnecessary costs in lab environments.
 
 ---
 
-# 🚀 Próximos projetos
+## 🚀 Next Projects
 
 - Terraform + Application Load Balancer
 - Terraform + Auto Scaling
